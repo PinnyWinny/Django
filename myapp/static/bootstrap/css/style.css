@@ -1,0 +1,188 @@
+.myimage{
+    height: 400px;
+    object-fit:cover;
+}
+.murray{
+    font-family:"JetBrains Mono ExtraBold";
+    font-size: x-large;
+    font-style: oblique;
+    text-align: center;
+}
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  color: #222;
+  background-color: lightblue;
+}
+
+/* Layout */
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 2rem 1.5rem;
+}
+
+section {
+  margin-bottom: 4rem;
+}
+
+/* Hero Section */
+#hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, #111, #333);
+  color: #fff;
+  border-radius: 12px;
+}
+
+#hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+#hero p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+/* Headings */
+h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #111;
+}
+
+/* Text */
+p {
+  max-width: 800px;
+  margin-bottom: 1rem;
+  color: #444;
+}
+
+/* Lists */
+ul {
+  list-style: none;
+  margin: 1.5rem 0;
+}
+
+ul li {
+  padding-left: 1.5rem;
+  margin-bottom: 0.75rem;
+  position: relative;
+}
+
+ul li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #111;
+  font-weight: bold;
+}
+
+/* Buttons */
+.button {
+  display: inline-block;
+  padding: 0.75rem 1.75rem;
+  margin-right: 1rem;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  background-color: #111;
+  color: #fff;
+}
+
+.button:hover {
+  background-color: #444;
+  transform: translateY(-2px);
+}
+
+.button.secondary {
+  background-color: transparent;
+  color: #111;
+  border: 2px solid #111;
+}
+
+.button.secondary:hover {
+  background-color: #111;
+  color: #fff;
+}
+
+/* CTA Section */
+#cta {
+  text-align: center;
+  padding: 3rem 2rem;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  #hero h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.6rem;
+  }
+
+  .button {
+    display: block;
+    margin: 0.75rem auto;
+    text-align: center;
+  }
+}
+/* Product Grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+/* Product Card */
+.product-card {
+  background-color: #fff;
+  border-radius: 12px;
+  text-align: center;
+  padding: 1rem;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+/* Hover Animation */
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.product-card:hover img {
+  transform: scale(1.05) rotate(-1deg);
+}
+
+/* Product Info */
+.product-card h3 {
+  margin: 1rem 0 0.5rem;
+  font-size: 1.1rem;
+  color: #111;
+}
+
+.product-card p {
+  font-size: 1rem;
+  color: #555;
+  font-weight: bold;
+}

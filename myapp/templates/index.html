@@ -1,16 +1,41 @@
-{% load static %}
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>TECHHUB</title>
-    <link rel="stylesheet" href="{% static 'css/style.css' %}">
-<!--    link to bootstrapp-->
-    <link rel="stylesheet" href="{% static 'bootstrap/css/bootstrap.css' %}">
-</head>
-<body>
-<H1 class="text-success">Welcome to my site</H1>
-<p>mrih ehiut tjiojnb doio egji rjirjn rerijg rtirjggi jrijgin ejriji jrijtirrgigkokffpoowk  ekp[fmv wkf-wkfvbk wokfionm grjgioeeoiegg geioggioeiob ijgiohengmmgrmgm rmgreogmeo oegrphteoejojtorkg eogrrojhthohterm egeogkroehn geogkoprg beogrog ogrogkrenh etgorkhoprnh iopgkroneogrm herer hrgerothrt hrenetohhrekmeth ettgropgkt ntkgrntgomr grigodtgmrkgmetom eterkgkr htmkter  heeriht hetetioh thehotnb</p>
-<script src="{% static 'bootsrap/js/bootstrap.js' %}"></script>
-</body>
-</html>
+{% extends 'base.html' %}
+{%block title%}Home {%endblock%}
+{%block content%}
+
+<!--carousel-->
+<div id="mycarousel" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="static/images/sports-shoes-1620500_1280.jpg" class="d-block w-100 myimage" alt="...">
+    </div>
+    <div class="carousel-item ">
+      <img src="static/images/sneakers-71623_1280.jpg" class="d-block w-100 myimage"  alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="static/images/winter-boots-3846915_1280.jpg" class="d-block w-100 myimage" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#mycarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#mycarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<!--intro-->
+<div class="container m-3">
+<div class="row">
+  <div class="col-md-6">
+    <h1 class="text-success">WHO ARE WE</h1>
+    <p class="murray">Best shoes distributors across all the country.Curated footwear for every step of your life. Quality materials, timeless design, and standout comfort—because your shoes should work as hard as you do.Where style meets the streets. Limited drops, everyday classics, and must-have heat to level up your fit. 👟🔥</p>
+    <a href="" class="btn btn-success">Our Services</a>
+</div>
+  <div class="col-md-6">
+    <img src="static/images/shoes-4748364_1280.jpg" alt="" width="400" >
+  </div>
+</div>
+</div>
+
+{%endblock%}

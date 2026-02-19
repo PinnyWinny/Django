@@ -1,10 +1,51 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Contact us</title>
-</head>
-<body>
-<h1>Tel:07556564564</h1>
-</body>
-</html>
+{% extends 'base.html' %}
+{%block title%}Contact us {%endblock%}
+{%block content%}
+
+<!--intro-->
+<div class="container-fluid">
+      <h2 class="text-center text-success">Contact us</h2>
+  <p class="lead text text-center">Welcome to Mwendothreads Help Center</p>
+
+</div>
+<div class="container">
+  <div class="row">
+    <div class="col-md-6 my-4">
+      <div class="bg-success-subtle rounded shadow p-3">
+      <h2>Send us a message:</h2>
+      <form method="POST">
+        {% csrf_token %}
+        <div class="mb-3">
+          <label for="fullname" class="form-label">Fullname</label>
+          <input name="fullname" type="text" id="fullname" class="form-control">
+
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email Address</label>
+          <input name="email" type="email"  id="email" class="form-control" placeholder="Example@gmail.com">
+        </div>
+        <div class="mb-3">
+          <label for="message" class="form-label">message</label>
+          <textarea name="message" id="message" class="form-control" rows="4"></textarea>
+        </div>
+        <button type=submit class="btn btn-success">SEND</button><br><br>
+
+      </form>
+        </div>
+    </div>
+    <div class="col-md-6 my-4">
+      <div class="bg-primary-subtle rounded shadow">
+        <h2 classs="text-success text-center">Our location</h2>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2524.805281936302!2d37.009946968615104!3d-1.1360559925668738!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f46f93de09f77%3A0x6eee653032648d37!2sKenyatta%20Road!5e1!3m2!1sen!2ske!4v1769766176327!5m2!1sen!2ske" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+      </div>
+
+    </div>
+  </div>
+
+
+
+</div>
+
+
+{%endblock%}
